@@ -280,7 +280,7 @@ PANELS.append(panel(
     "arrow makes the 'one node -> one tiddler' mapping explicit. The memory "
     "rail feeds UP into the projector.\n\n"
     "How to see it: pdfdrill tiddlers. Real output: 2004.05631v1.html, "
-    "heimUFT.html, kolbe2018hubbard.html - each a single self-contained wiki.",
+    "heimUFT.html - each a single self-contained wiki.",
     card, [
         {"id": "p1", "from": "graph", "to": "projector", "kind": "feed",
          "from_side": "right", "to_side": "left"},
