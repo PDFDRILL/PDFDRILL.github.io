@@ -34,7 +34,7 @@ Read `docs/maintenance/HISTORY.md` once. It lists what went wrong here and why e
 |---|---|---|
 | **Fixed** | the `DESIGN` block in `index.html`, `design.sha256`, `.github/`, `check-home.py`, `tools/`, `.claude/`, this file | Never change unless the owner asks for exactly that change. The pre-commit gate refuses them. |
 | **Hand-written** | `index.html` inside `CONTENT` markers, `translate.html` text, rows in `reports/index.html`, `README.md`, `docs/maintenance/*.md` | Edit, then run the checks. |
-| **Delivered** | `reports/<bibkey>/*`, `files/*`, `*.inspect.html`, `*-formula-report.html`, `*-compare.html`, the TiddlyWiki files (`heimUFT.html`, `kolbe2018hubbard*.html`, `2004.05631v1.html`, `pdfdrill-audit.html`, `*.tiddlers.json`) | Copy in exactly as the owner delivered them (`cp`). Never open them to edit, reformat, "fix" or "verify". An agent once damaged one this way and cost the owner an hour. |
+| **Delivered** | `reports/<bibkey>/*`, `files/*`, `*.inspect.html`, `*-formula-report.html`, `*-compare.html`, the TiddlyWiki files (`heimUFT.html`, `2004.05631v1.html`, `pdfdrill-audit.html`, `*.tiddlers.json`) | Copy in exactly as the owner delivered them (`cp`). Never open them to edit, reformat, "fix" or "verify". An agent once damaged one this way and cost the owner an hour. |
 
 ## Tasks
 
